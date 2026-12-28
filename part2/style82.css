@@ -1,0 +1,34 @@
+.wrapper {
+    width: 50%;
+    margin: auto
+}
+
+.block {
+    border: 1px solid black;
+    margin-top: 15px;
+    padding: 0px 0px 30px 0px;
+
+}
+
+h2 {
+    margin-left: 20px;
+    font-family: Roboto ;
+}
+
+img {
+    float: left;
+    margin: 0px 10px 0px 0px;
+    border: 2px solid black;
+
+}
+
+a {
+    float: right;
+    margin-top:30px;
+}
+
+p {
+    font-family: Roboto;
+    padding: 15px;
+    line-height: 30px;
+}
